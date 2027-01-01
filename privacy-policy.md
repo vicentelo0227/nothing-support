@@ -1,33 +1,37 @@
-放空 Nothing 隱私政策
+放空 Nothing Privacy Policy
 
-更新日期：2026 年 11 月 16 日
+Last updated: January 1, 2027
 
-「放空 Nothing」提供離線風景輪播與自然環境音。
+放空 Nothing plays bundled landscape photos, nature sounds and music. It works offline.
 
-資料收集
+Data collection
 
-App 不要求建立帳號，不收集或傳送姓名、電子郵件、位置、裝置識別碼或使用紀錄。App 不含廣告、追蹤或第三方分析 SDK，也不會存取麥克風、相機、聯絡人或照片圖庫。
+None. The app has no account, ads, analytics or tracking. It does not collect, transmit, share or sell your name, email, location, device identifiers or usage data, and it does not access your microphone, camera, contacts or photo library. The developer operates no server for this app and receives no data from it.
 
-裝置內的設定
+Data kept on your device
 
-App 使用裝置本機儲存記住所選場景與自然聲種類、總音量、各層音量與開關、自動播放、各類自然聲的輪換／固定偏好、配樂清單、收藏照片、具名搭配及定時偏好，供下次使用。這些設定不會由 App 傳送給開發者或第三方。移除 App 會移除一般本機設定。試用起始時間、最後確認時間及已閱讀試用說明的紀錄另外儲存在裝置 Keychain，通常會在移除及重新安裝後保留，以避免重設試用；裝置重置、簽章或系統變更可能影響保留狀態。這些紀錄不包含姓名或聯絡資料，也不會由 App 傳送給開發者。
+Your preferences (scene, sounds, music, volumes, timer, autoplay and favorite photos) are saved locally for the next time you use the app. Deleting the app removes them. A small record of when you first and last opened the app and whether the full-version invitation has been handled is kept in the device Keychain, so reinstalling does not restart the free period. It contains no personal information, is never sent by the app to the developer or anyone else, and may remain after the app is deleted until the device is erased.
 
-照片與聲音
+Purchases
 
-風景照片與環境音隨 App 一起安裝，播放時不需要連線，也不會向素材網站傳送資料。若使用者選擇開啟外部素材來源連結，外部網站依其自己的隱私政策處理該次造訪。
+Purchases, subscriptions and restores are handled by Apple through the App Store. The app only reads the purchase status that Apple verifies on your device. It never sees your payment details and sends no transaction data to the developer. Apple processes purchases, billing and Family Sharing under its own privacy policy. You can manage or cancel a subscription in your Apple Account settings.
 
-系統服務
+Third-party services
 
-App 使用 iOS 的音訊與媒體控制功能提供背景播放。Apple 提供的 App Store、裝置備份或使用者自願分享的系統診斷服務，依 Apple 的政策和使用者設定運作。
+All media is bundled with the app, and playback contacts no server. If you open a source or license link in the credits, that website handles your visit under its own privacy policy. The App Store, device backups and any diagnostics you choose to share are provided by Apple under its policies and your system settings.
 
-購買與恢復
+Retention and deletion
 
-完整版購買、訂閱及恢復由 Apple 的 App Store 與 StoreKit 處理，可能需要網路及 Apple 帳號。App 只使用 Apple 驗證的購買與訂閱狀態來決定可用內容，不取得付款卡號或帳務資料，也不將交易資料傳送到開發者的伺服器。Apple 依其政策處理購買、帳務及家庭共享；可在系統訂閱設定管理或取消訂閱。
+The developer holds no data about you, so there is nothing to access, correct or delete on the developer's side. To remove the data on your device, delete the app.
 
-政策更新
+Children
 
-未來若變更資料處理方式，會同步更新此政策與 App Store 的隱私資訊。
+The app collects no data from anyone, including children.
 
-聯絡與支援
+Changes
 
-如對本政策或 App 使用有疑問，請聯絡：bmushmusicofficial@gmail.com
+If the app's data practices change, this policy and the App Store privacy details will be updated together.
+
+Contact
+
+Questions about this policy or the app: bmushmusicofficial@gmail.com
